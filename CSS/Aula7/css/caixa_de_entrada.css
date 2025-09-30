@@ -1,0 +1,49 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    h2 {
+      color: #0055aa;
+    }
+
+    .caixa-de-entrada {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .mensagem {
+      display: table-row;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .coluna {
+      display: table-cell;
+      padding: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .mensagem {
+        display: block;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+      }
+
+      .coluna {
+        display: block;
+        padding: 5px 10px;
+      }
+
+      .assunto {
+        font-weight: bold;
+        font-size: 1.1em;
+      }
+
+      .linha-inferior {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.9em;
+        color: #555;
+        padding: 0 10px;
+      }
+    }

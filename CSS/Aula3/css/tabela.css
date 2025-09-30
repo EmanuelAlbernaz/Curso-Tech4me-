@@ -1,0 +1,59 @@
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+
+    .tabela-container {
+      width: 700px;
+      border-collapse: collapse;
+      border: 1px solid #ccc;
+    }
+
+    .tabela-container caption {
+      background-color: #006699;
+      color: white;
+      font-weight: bold;
+      font-size: 12px;
+      padding: 10px;
+      caption-side: top;
+    }
+
+    .tabela-container caption span {
+      font-size: 12px;
+      font-weight: normal;
+      display: block;
+      margin-top: 5px;
+    }
+
+    .tabela-container th {
+      background-color: #82c3f8;
+      padding: 8px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: bold;
+      border: 1px solid #ffffff;
+    }
+
+    .tabela-container td {
+      padding: 8px; 
+      font-size: 12px;
+      border: 1px solid #c6e8f2;
+    }
+
+    .posicao {
+      background-color: #bebfc1;
+      text-align: center;
+      font-weight: bold;
+      width: 60px;
+    }
+
+    .cidade {
+      text-align: left;
+      font-size: 12px;
+      color: #025f8d;
+      background-color: #c6e8f2;
+    }
+
+    .pop {
+      background-color: #c6e8f2;
+    }

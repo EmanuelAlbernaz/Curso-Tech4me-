@@ -1,0 +1,23 @@
+.spinner-container {
+      width: 300px; 
+      margin: 100px auto;
+      text-align: center;
+    }
+
+    .spinner {
+      width: 100%;
+      transform-origin: center center;
+      animation: girar 2s ease-out forwards;
+    }
+
+    @keyframes girar {
+      0% {
+        transform: rotate(0deg);
+      }
+      30% {
+        transform: rotate(1440deg); 
+      }
+      100% {
+        transform: rotate(1800deg); 
+      }
+    }

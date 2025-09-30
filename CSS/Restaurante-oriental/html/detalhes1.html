@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KAIYO SUSHI - Detalhes</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/Prova CSS/css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">KAIYO SUSHI</a>
+        <a href="cardapio.html" class="btn btn-outline-light">Voltar</a>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <section class="product-detail text-center">
+        <img
+          src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggcx1H_iT4vTBkXJLj-T__RUoLFLe3K-vsJ5ZG6nLq1ZDCHfrs8M40wHFSndP5Zhvcx4b6_QwukYkDUzE1nAlQlR8mmmgpRH1iFrO5IDJV0urT5z_hRWUU0Pi6o3979x2cdJQJ-7iPJ2WIDeOhU6egT8-IbkzLRsDxUlWqpFSJkR4Nrn8ZT7u3b1Mk/s2000/receita-de-sushi.jpg"
+          alt="Sushi"
+          class="product-image mb-3"
+        />
+        <h2>Sushi Tradicional</h2>
+        <p>
+          Uma experiência única com arroz japonês e peixe fresco do dia por
+          apenas R$2,00 a unidade.
+        </p>
+        <button class="btn btn-danger buy-btn mb-3">Comprar</button>
+
+        <form id="promoForm" class="w-50 mx-auto text-start">
+          <h5>Receber promoções deste produto</h5>
+          <div class="mb-3">
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Digite seu e-mail"
+              required
+            />
+          </div>
+          <div class="form-check mb-3">
+            <input
+              type="checkbox"
+              class="form-check-input"
+              id="termsCheck"
+              required
+            />
+            <label for="termsCheck" class="form-check-label"
+              >Aceito os termos de uso</label
+            >
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      const form = document.getElementById("promoForm");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("E-mail cadastrado com sucesso!");
+        form.reset();
+      });
+    </script>
+  </body>
+</html>

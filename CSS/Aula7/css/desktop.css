@@ -1,0 +1,9 @@
+.apenas-desktop {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .apenas-desktop {
+    display: block;
+  }
+}

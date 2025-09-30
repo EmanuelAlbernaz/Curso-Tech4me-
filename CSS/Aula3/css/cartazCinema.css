@@ -1,0 +1,32 @@
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.poster {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px;
+  border: 5px dotted #ffcc00;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.poster img {
+  width: 200px;
+  height: auto;
+}
+
+.destaque1 {
+  padding: 30px;
+}
+
+.destaque2 {
+  margin: 40px;
+}
+
+.destaque3 {
+  border-width: 10px;
+}

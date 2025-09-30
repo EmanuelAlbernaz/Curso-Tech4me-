@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Summit 2025</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
+    />
+
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav
+      class="navbar is-primary"
+      role="navigation"
+      aria-label="main navigation"
+    >
+      <div class="navbar-brand">
+        <a class="navbar-item" href="#">
+          <strong>Tech Summit</strong>
+        </a>
+
+        <a
+          role="button"
+          class="navbar-burger"
+          aria-label="menu"
+          aria-expanded="false"
+          data-target="navbarMenu"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="navbarMenu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="#">Inicio</a>
+          <a class="navbar-item" href="#palestrantes">Palestrantes</a>
+          <a class="navbar-item" href="#inscricao">Inscrição</a>
+          <a class="navbar-item" href="#contato">Contato</a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero is-primary is-fullheight-with-navbar">
+      <div class="hero-body">
+        <div class="container has-text-centered">
+          <h1 class="title is-1">Tech Summit 2025</h1>
+          <h2 class="subtitle is-3">
+            O maior evento de tecnologia e inovação do ano!
+          </h2>
+          <a href="#inscricao" class="button is-warning is-large"
+            >Inscreva-se agora</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="columns is-variable is-8 is-multiline has-text-centered">
+          <div class="column is-12-mobile is-4-desktop">
+            <p class="title is-4">📅 10 de Outubro</p>
+            <p>Das 09h às 18h</p>
+          </div>
+          <div class="column is-12-mobile is-4-desktop">
+            <p class="title is-4">📍 São Paulo - SP</p>
+            <p>Centro de Convenções Tech</p>
+          </div>
+          <div class="column is-12-mobile is-4-desktop">
+            <p class="title is-4">💰 Entrada Gratuita</p>
+            <p>Inscrição antecipada obrigatória</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="palestrantes">
+      <div class="container">
+        <h2 class="title is-3 has-text-centered">Palestrantes</h2>
+        <div class="columns is-multiline">
+          <div class="column is-12-mobile is-4-desktop">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image is-4by3">
+                  <img
+                    src="https://drogariasantoremedio.com.br/wp-content/uploads/2018/07/mulher-saude-dicas-cuidados-1.jpg"
+                    alt="Palestrante 1"
+                  />
+                </figure>
+              </div>
+              <div class="card-content">
+                <p class="title is-5">Ana Souza</p>
+                <p>Especialista em IA e CEO da FutureTech.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-12-mobile is-4-desktop">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image is-4by3">
+                  <img
+                    src="https://media.istockphoto.com/id/1616831320/pt/foto/smiling-mature-latin-or-indian-businessman-holding-smartphone-in-office-middle-aged-manager.jpg?s=612x612&w=0&k=20&c=mB1vhlYuv9TrLZoD9JekMegt9tBXn-p3FyoSrpxd9qg="
+                    alt="Palestrante 2"
+                  />
+                </figure>
+              </div>
+              <div class="card-content">
+                <p class="title is-5">Carlos Lima</p>
+                <p>Engenheiro da Google e especialista em Cloud.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="column is-12-mobile is-4-desktop">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image is-4by3">
+                  <img
+                    src="https://blog.ceem.com.br/wp-content/uploads/2019/03/278944-entenda-como-esta-a-presenca-da-mulher-no-mercado-de-trabalho.jpg"
+                    alt="Palestrante 3"
+                  />
+                </figure>
+              </div>
+              <div class="card-content">
+                <p class="title is-5">Juliana Ribeiro</p>
+                <p>Desenvolvedora e fundadora do DevGirls.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="inscricao">
+      <div class="container">
+        <h2 class="title is-3 has-text-centered">Inscreva-se</h2>
+        <div class="columns is-centered">
+          <div class="column is-12-mobile is-6-desktop">
+            <form>
+              <div class="field">
+                <label class="label">Nome</label>
+                <div class="control">
+                  <input
+                    class="input"
+                    type="text"
+                    placeholder="Seu nome completo"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label">E-mail</label>
+                <div class="control">
+                  <input
+                    class="input"
+                    type="email"
+                    placeholder="Seu e-mail"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label">Área de Interesse</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select>
+                      <option>Palestras</option>
+                      <option>Workshops</option>
+                      <option>Networking</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="control">
+                  <button class="button is-success is-fullwidth">Enviar</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer has-background-light" id="contato">
+      <div class="content has-text-centered">
+        <p>
+          <strong>Tech Summit 2025</strong> - &copy; Todos os direitos
+          reservados.
+        </p>
+        <p>
+          <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const burger = document.querySelector(".navbar-burger");
+        const menu = document.querySelector("#navbarMenu");
+        burger.addEventListener("click", () => {
+          burger.classList.toggle("is-active");
+          menu.classList.toggle("is-active");
+        });
+      });
+    </script>
+  </body>
+</html>

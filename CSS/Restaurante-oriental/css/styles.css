@@ -1,0 +1,73 @@
+html {
+  margin: 0; padding: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.5);
+}
+
+body {
+    margin: 0; padding: 0;
+}
+
+.logo {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 3rem;
+  letter-spacing: 0.1em;
+  text-shadow: 2px 2px 5px #222;
+}
+
+.first-letter {
+  color: #f44336;
+  text-shadow: 2px 2px 5px #800000;
+}
+
+.menu-link-section {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-link {
+  background-color: #f44336;
+  padding: 20px 40px;
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  box-shadow: 2px 2px 10px #800000;
+  transition: background-color 0.3s ease;
+}
+
+.menu-link:hover {
+  background-color: #d32f2f;
+}
+
+.product-image {
+  width: 100%;
+  max-width: 600px;
+  transition: transform 0.3s ease;
+}
+
+.product-image:hover {
+  transform: scale(1.1);
+}
+
+.buy-btn {
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {opacity: 1;}
+  50% {opacity: 0.5;}
+}
